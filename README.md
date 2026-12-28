@@ -2,6 +2,16 @@
 
 Cliente HTTP Go sin dependencias externas. Primer puerto del [original 2.2.1](https://github.com/valianx/resilient-http/tree/31061ac). Requiere Go 1.27.1 o compatible. El módulo es github.com/valianx/resilient-http-go y se versiona de forma independiente.
 
+## Instalación
+
+```sh
+go get github.com/valianx/resilient-http-go@main
+```
+
+Hasta el primer tag, Go fija una pseudoversión en tu go.mod.
+
+[Guía técnica](docs/API.md) · [Arquitectura y reglas](docs/GOVERNANCE.md) · [Ejemplo ejecutable](example_test.go) · [Cómo aportar](CONTRIBUTING.md) · [Seguridad](SECURITY.md) · [Cambios](CHANGELOG.md) · [Licencia MIT](LICENSE)
+
 ## Ejemplo
 
 ```go
@@ -29,8 +39,6 @@ func main() {
     fmt.Println(res.Status, res.Attempts)
 }
 ```
-
-Para usar un repositorio privado configura acceso Git y GOPRIVATE para github.com/valianx. Antes del primer tag puedes consumir la revisión con `go get github.com/valianx/resilient-http-go@main`. Go guarda una pseudoversión. Ejecuta `go test -cover ./...` y `go vet ./...` desde este repositorio.
 
 ## Política
 
